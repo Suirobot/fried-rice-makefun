@@ -12,17 +12,24 @@ const OUT = "/output/entry.txt";
 
 // The recipe, section by section: the title and the amounts first,
 // then the numbered method, the two variations and the three tips.
-const PARTS = [
-  "GOLDEN FRIED RICE (serves 2): yolk-coat rice - grains fry golden, separate.",
-  "400g day-old rice; 120g chicken; 60g carrot; 80g peas; 4 spring onions (whites/greens split); 3 eggs (yolks coat rice, whites = ribbons); 4 garlic cloves; 1 shallot; 1 tsp ginger; sauce: 1 Tbsp light soy, 2 tsp kecap manis, 1 tsp fish sauce, 1/2 tsp sugar, 1/4 tsp white pepper.",
+// Each section is named so a step can be edited (or reordered) in
+// exactly one place, and the assembly below reads in serving order.
+const TITLE =
+  "GOLDEN FRIED RICE (serves 2): yolk-coat rice - grains fry golden, separate.";
+const INGREDIENTS =
+  "400g day-old rice; 120g chicken; 60g carrot; 80g peas; 4 spring onions (whites/greens split); 3 eggs (yolks coat rice, whites = ribbons); 4 garlic cloves; 1 shallot; 1 tsp ginger; sauce: 1 Tbsp light soy, 2 tsp kecap manis, 1 tsp fish sauce, 1/2 tsp sugar, 1/4 tsp white pepper.";
+const STEPS = [
   "1. Rub yolks into rice; break all clumps.",
   "2. Ripping-hot wok, 1 Tbsp oil: whites 30 sec, chicken 3 min; reserve.",
   "3. 1 Tbsp oil; garlic, shallot, ginger, whites: 30 sec. Rice in; press 30 sec to char, toss 4 min.",
   "4. Sauce round the hot edge to caramelise; add carrot, peas, chicken; toss 2 min.",
-  "5. Ribbons, greens, 10g butter in; serve.",
-  "Vary: (1) Kimchi +100g, gochujang 1 tsp, no kecap. (2) Lap cheong 100g for chicken + basil.",
-  "Tips: (1) Separate: chill rice uncovered overnight, or tray-dry 30 min. (2) Smoky: hottest pan, small batches, 30-sec no-stir char = home wok hei. (3) Never soggy: sauce last, at the edge; no water, no crowding."
+  "5. Ribbons, greens, 10g butter in; serve."
 ];
+const VARIATIONS =
+  "Vary: (1) Kimchi +100g, gochujang 1 tsp, no kecap. (2) Lap cheong 100g for chicken + basil.";
+const TIPS =
+  "Tips: (1) Separate: chill rice uncovered overnight, or tray-dry 30 min. (2) Smoky: hottest pan, small batches, 30-sec no-stir char = home wok hei. (3) Never soggy: sauce last, at the edge; no water, no crowding.";
+const PARTS = [TITLE, INGREDIENTS, ...STEPS, VARIATIONS, TIPS];
 const LINE = PARTS.join("\n");
 
 // The cap from the competition brief, enforced before anything is

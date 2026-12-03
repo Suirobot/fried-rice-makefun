@@ -13,15 +13,15 @@ const OUT = "/output/entry.txt";
 // The recipe, section by section: the title and the amounts first,
 // then the numbered method, the two variations and the three tips.
 const PARTS = [
-  "GOLDEN FRIED RICE (serves 2)",
-  "Rice: 400g day-old jasmine rice, cold. Protein: 120g chicken thigh, diced; 8 prawns. Veg: 80g frozen peas, 1 carrot (60g) diced, 4 spring onions. Egg: 3 eggs. Aromatics: 4 garlic cloves minced, 1 shallot sliced, 1 tsp grated ginger. Sauce: 1 tbsp light soy, 1 tsp kecap manis, 1 tsp fish sauce, 1/2 tsp sugar, 1/4 tsp white pepper.",
-  "1. Separate rice grains by hand. Fry eggs in 1 tbsp oil, 1 min; set aside.",
-  "2. Sear chicken and prawns in hot oil, 3 min; set aside.",
-  "3. Fry garlic, shallot, ginger 30 sec. Add rice, fry 4 min.",
-  "4. Add sauce, carrot, peas; fry 2 min. Return protein and egg, toss 1 min.",
-  "5. Add spring onions and 10g butter; serve.",
-  "Variations: (1) add 100g kimchi + 1 tsp gochujang; (2) swap chicken for 120g lap cheong.",
-  "Tips: (1) use cold, dry rice; (2) cook in a ripping-hot, uncrowded pan; (3) add sauce last, never water."
+  "GOLDEN FRIED RICE (serves 2): yolk-coat rice - grains fry golden, separate.",
+  "400g day-old rice; 120g chicken; 60g carrot; 80g peas; 4 spring onions (whites/greens split); 3 eggs (yolks coat rice, whites = ribbons); 4 garlic cloves; 1 shallot; 1 tsp ginger; sauce: 1 Tbsp light soy, 2 tsp kecap manis, 1 tsp fish sauce, 1/2 tsp sugar, 1/4 tsp white pepper.",
+  "1. Rub yolks into rice; break all clumps.",
+  "2. Ripping-hot wok, 1 Tbsp oil: whites 30 sec, chicken 3 min; reserve.",
+  "3. 1 Tbsp oil; garlic, shallot, ginger, whites: 30 sec. Rice in; press 30 sec to char, toss 4 min.",
+  "4. Sauce round the hot edge to caramelise; add carrot, peas, chicken; toss 2 min.",
+  "5. Ribbons, greens, 10g butter in; serve.",
+  "Vary: (1) Kimchi +100g, gochujang 1 tsp, no kecap. (2) Lap cheong 100g for chicken + basil.",
+  "Tips: (1) Separate: chill rice uncovered overnight, or tray-dry 30 min. (2) Smoky: hottest pan, small batches, 30-sec no-stir char = home wok hei. (3) Never soggy: sauce last, at the edge; no water, no crowding."
 ];
 const LINE = PARTS.join("\n");
 

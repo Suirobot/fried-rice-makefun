@@ -1,3 +1,7 @@
+// Assembly order: the sections below are declared in serving
+// order (title, ingredients, steps, variations, tips), joined
+// with newlines into one line, checked against the cap, and
+// only then written out by main() at the bottom of this file.
 // The Seriously Upgraded Fried Rice Recipe — entrypoint.
 // Writes one complete fried rice recipe (at most 1000 characters)
 // to /output/entry.txt.
